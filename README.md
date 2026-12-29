@@ -433,3 +433,11 @@ Switch to Node.js 24 or later.
 
 **pnpm wants to remove `node_modules`, or stops with `ERR_PNPM_ABORTED_REMOVE_MODULES_DIR_NO_TTY`**
 This happens after the project folder is moved or renamed. Run `pnpm install` in a terminal and confirm.
+
+
+## Product and engineering overview
+
+This AI-enabled learning management system (LMS) combines course publishing, video lessons, quizzes, learner progress, subscriptions and an AI tutor. Next.js and React provide the application interface, Convex handles backend data and live updates, Clerk provides identity and billing, and Mux supports video delivery. The AI tutor uses the AI SDK and Vercel AI Gateway.
+
+The project illustrates education technology, full-stack SaaS engineering and AI integration. Optional integrations require the configuration described in this README.
+
